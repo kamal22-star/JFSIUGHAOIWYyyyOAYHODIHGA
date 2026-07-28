@@ -42,5 +42,16 @@
     "statusImgUrl": "",
     "footerImgUrl": "",
     "audioUrl": ""
+  },
+  {
+    "id": "1785269991798",
+    "title": "made ?",
+    "value": "PS?",
+    "description": "made in Palestine",
+    "icon": "https://github.com/kamal22-star/JFSIUGHAOIWYyyyOAYHODIHGA/blob/main/palestine.png?raw=true",
+    "statusType": "none",
+    "statusImgUrl": "",
+    "footerImgUrl": "https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXAxbjdmcXhoZjl0cnNiem42bm1zaTEyZGk3ZzQ4NGkyajRvdGo3bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VPSOS9RZ96JmPe7J1l/giphy.gif",
+    "audioUrl": ""
   }
 ]
