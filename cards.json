@@ -53,5 +53,16 @@
     "statusImgUrl": "",
     "footerImgUrl": "https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXAxbjdmcXhoZjl0cnNiem42bm1zaTEyZGk3ZzQ4NGkyajRvdGo3bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VPSOS9RZ96JmPe7J1l/giphy.gif",
     "audioUrl": ""
+  },
+  {
+    "id": "1787332367027",
+    "title": "الهجمات الحاليه",
+    "value": "5 هجمات",
+    "description": "تم تصدي 5 هجمات ",
+    "icon": "😘",
+    "statusType": "blue",
+    "statusImgUrl": "",
+    "footerImgUrl": "https://github.com/kamal22-star/JFSIUGHAOIWYyyyOAYHODIHGA/blob/main/giphy.gif?raw=true",
+    "audioUrl": ""
   }
 ]
